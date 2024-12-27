@@ -67,4 +67,3 @@ This README provides basic Docker commands and management tips.
 - Always tag your images with meaningful tags for better version management.
 - Use Docker Compose for managing multi-container applications.
 - Regularly clean up unused images and containers to save disk space.
-/******  1d98076f-207c-42f1-aee9-5bf2796c757f  *******/
