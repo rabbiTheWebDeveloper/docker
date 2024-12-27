@@ -1,0 +1,70 @@
+/*************  ✨ Codeium Command ⭐  *************/
+# Docker Basics
+
+This README provides basic Docker commands and management tips.
+
+## Basic Docker Commands
+
+- **Build an Image:**
+  ```bash
+  docker build -t <image_name> .
+  ```
+
+- **Run a Container:**
+  ```bash
+  docker run -d -p <host_port>:<container_port> <image_name>
+  ```
+
+- **List Running Containers:**
+  ```bash
+  docker ps
+  ```
+
+- **Stop a Container:**
+  ```bash
+  docker stop <container_id>
+  ```
+
+- **Remove a Container:**
+  ```bash
+  docker rm <container_id>
+  ```
+
+- **List Images:**
+  ```bash
+  docker images
+  ```
+
+- **Remove an Image:**
+  ```bash
+  docker rmi <image_id>
+  ```
+
+## Managing Docker
+
+- **View Logs of a Container:**
+  ```bash
+  docker logs <container_id>
+  ```
+
+- **Access a Running Container:**
+  ```bash
+  docker exec -it <container_id> /bin/bash
+  ```
+
+- **Restart a Container:**
+  ```bash
+  docker restart <container_id>
+  ```
+
+- **Prune Unused Docker Objects:**
+  ```bash
+  docker system prune
+  ```
+
+## Tips
+
+- Always tag your images with meaningful tags for better version management.
+- Use Docker Compose for managing multi-container applications.
+- Regularly clean up unused images and containers to save disk space.
+/******  1d98076f-207c-42f1-aee9-5bf2796c757f  *******/
